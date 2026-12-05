@@ -4,7 +4,7 @@
 #include <avr/pgmspace.h>
 #include <Fonts/FreeSansBold12pt7b.h>
 
-// ---------------- Matrix-Pins (wie in deiner Vorlage) ----------------
+// ---------------- Matrix-Pins ----------------
 #define CLK 50
 #define LAT 10
 #define OE  51
